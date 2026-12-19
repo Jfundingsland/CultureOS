@@ -1,0 +1,20 @@
+name: Source editorial images
+on:
+  push:
+    branches: [editorial-v3-review]
+    paths: ['.github/workflows/source-editorial-images.yml','source-editorial-images.py']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests pillow
+      - run: python source-editorial-images.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: editorial-image-sources
+          path: editorial-images/
