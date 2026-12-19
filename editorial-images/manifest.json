@@ -1,0 +1,57 @@
+{
+  "topgun": {
+    "title": "US Navy 031025-N-9411J-002 An F-A-18F Super Hornet flies over the Western Pacific Ocean during flight operations.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:US_Navy_031025-N-9411J-002_An_F-A-18F_Super_Hornet_flies_over_the_Western_Pacific_Ocean_during_flight_operations.jpg",
+    "author": "U.S. Navy",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Navy",
+    "originalWidth": 3008,
+    "originalHeight": 1960,
+    "crop": "(0.5, 0.5); 16:9; no enlargement",
+    "note": "Thematic editorial illustration, not official artwork or a production still."
+  },
+  "mission": {
+    "title": "Misty Mountain Roads (Unsplash).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Misty_Mountain_Roads_%28Unsplash%29.jpg",
+    "author": "Fritz Bielmeier",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalWidth": 3500,
+    "originalHeight": 2291,
+    "crop": "(0.5, 0.55); 16:9; no enlargement",
+    "note": "Thematic editorial illustration, not official artwork or a production still."
+  },
+  "foundation": {
+    "title": "V 372 Orionis Hubble.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:V_372_Orionis_Hubble.jpg",
+    "author": "ESA/Hubble & NASA, J. Bally, M. Robberto",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "originalWidth": 4003,
+    "originalHeight": 3983,
+    "crop": "(0.55, 0.5); 16:9; no enlargement",
+    "note": "Thematic editorial illustration, not official artwork or a production still."
+  },
+  "luck": {
+    "title": "Five leaved clover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Five_leaved_clover.jpg",
+    "author": "Hannes wilms",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "originalWidth": 4000,
+    "originalHeight": 2250,
+    "crop": "(0.5, 0.5); 16:9; no enlargement",
+    "note": "Thematic editorial illustration, not official artwork or a production still."
+  },
+  "marvel": {
+    "title": "Manhattan skyline at night.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Manhattan_skyline_at_night.jpg",
+    "author": "Aromero085",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "originalWidth": 6000,
+    "originalHeight": 4000,
+    "crop": "(0.5, 0.5); 16:9; no enlargement",
+    "note": "Thematic editorial illustration, not official artwork or a production still."
+  }
+}
