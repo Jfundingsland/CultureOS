@@ -8,7 +8,8 @@
     "originalWidth": 3008,
     "originalHeight": 1960,
     "crop": "(0.5, 0.5); 16:9; no enlargement",
-    "note": "Thematic editorial illustration, not official artwork or a production still."
+    "note": "Thematic editorial illustration, not official artwork or a production still.",
+    "colorTreatment": "Cool navy/silver source color grade, no blur or enlargement; same license as original."
   },
   "mission": {
     "title": "Misty Mountain Roads (Unsplash).jpg",
@@ -19,7 +20,8 @@
     "originalWidth": 3500,
     "originalHeight": 2291,
     "crop": "(0.5, 0.55); 16:9; no enlargement",
-    "note": "Thematic editorial illustration, not official artwork or a production still."
+    "note": "Thematic editorial illustration, not official artwork or a production still.",
+    "colorTreatment": "Cool navy/silver source color grade, no blur or enlargement; same license as original."
   },
   "foundation": {
     "title": "V 372 Orionis Hubble.jpg",
@@ -30,7 +32,8 @@
     "originalWidth": 4003,
     "originalHeight": 3983,
     "crop": "(0.55, 0.5); 16:9; no enlargement",
-    "note": "Thematic editorial illustration, not official artwork or a production still."
+    "note": "Thematic editorial illustration, not official artwork or a production still.",
+    "colorTreatment": "Cool navy/silver source color grade, no blur or enlargement; same license as original."
   },
   "luck": {
     "title": "Five leaved clover.jpg",
@@ -41,7 +44,8 @@
     "originalWidth": 4000,
     "originalHeight": 2250,
     "crop": "(0.5, 0.5); 16:9; no enlargement",
-    "note": "Thematic editorial illustration, not official artwork or a production still."
+    "note": "Thematic editorial illustration, not official artwork or a production still.",
+    "colorTreatment": "Cool navy/silver source color grade, no blur or enlargement; same license as original."
   },
   "marvel": {
     "title": "Manhattan skyline at night.jpg",
@@ -52,6 +56,7 @@
     "originalWidth": 6000,
     "originalHeight": 4000,
     "crop": "(0.5, 0.5); 16:9; no enlargement",
-    "note": "Thematic editorial illustration, not official artwork or a production still."
+    "note": "Thematic editorial illustration, not official artwork or a production still.",
+    "colorTreatment": "Cool navy/silver source color grade, no blur or enlargement; same license as original."
   }
 }
