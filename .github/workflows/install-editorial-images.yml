@@ -1,0 +1,34 @@
+name: Install verified editorial imagery
+on:
+  push:
+    branches: [editorial-v3-review]
+    paths: ['.github/workflows/install-editorial-images.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: editorial-image-sources
+          run-id: 50426359680
+          github-token: ${{ github.token }}
+          path: editorial-images
+      - run: |
+          python - <<'PY'
+          import json, pathlib
+          p=pathlib.Path('editorial-images')
+          m=json.loads((p/'manifest.json').read_text())
+          assert len(m)==5
+          assert all((p/f'{k}-{w}.jpg').stat().st_size>10000 for k in m for w in (768,1440,2880))
+          m['foundation']['author']='ESA/Hubble & NASA, J. Bally, M. Robberto'
+          (p/'manifest.json').write_text(json.dumps(m,indent=2))
+          PY
+          git config user.name "CultureOS editorial QA"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add editorial-images
+          git commit -m "Install verified 768, 1440 and 2880px editorial images with attribution"
+          git push origin HEAD:editorial-v3-review
