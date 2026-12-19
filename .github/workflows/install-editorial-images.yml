@@ -11,6 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/download-artifact@v4
         with:
           name: editorial-image-sources
@@ -40,4 +42,16 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add editorial-images
           git commit -m "Apply cool source color grade to verified editorial images with attribution"
+          git pull --rebase origin editorial-v3-review
           git push origin HEAD:editorial-v3-review
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node editorial-qa.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cultureos-final-graded-qa
+          path: qa/
